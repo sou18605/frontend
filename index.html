@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Balaji Computer and Career Academy</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <div class="header-top">
+        <h1>Welcome to Balaji Computer and Career Academy</h1>
+        <button id="menuBtn">☰ Menu</button>
+    </div>
+
+    <nav id="menu" class="hidden">
+        <ul>
+            <li>Computer & Office Automation
+                <ul class="submenu">
+                    <li><a href="/">Computer Basics</a></li>
+                    <li><a href="/">Advanced Excel</a></li>
+                    <li><a href="/">MS Office</a></li>
+                    <li><a href="/">MIS Reporting</a></li>
+                </ul>
+            </li>
+
+            <li>Accounts & ERP
+                <ul class="submenu">
+                    <li><a href="/">MIS Reporting</a></li>
+                    <li><a href="/">SAP FICO</a></li>
+                    <li><a href="/">Accounts Payable(P2P)</a></li>
+                    <li><a href="/">Accounts Receivable(O2C)</a></li>
+                    <li><a href="/">Record to Report(R2R)</a></li>
+                </ul>
+            </li>
+
+            <li>Digital & Creative Skills
+                <ul class="submenu">
+                    <li><a href="/">Digital Marketing</a></li>
+                    <li><a href="/">Graphic Design</a></li>
+                    <li><a href="/">Video Editing</a></li>
+                    <li><a href="/">Language Typing</a></li>
+                </ul>
+            </li>
+
+            <li>Soft Skills
+                <ul class="submenu">
+                    <li><a href="/">Effective Communication</a></li>
+                    <li><a href="/">Interview Ready</a></li>
+                    <li><a href="/">Business Communication</a></li>
+                    <li><a href="/">Corporate Etiquettes</a></li>
+                </ul>
+            </li>
+
+            <li>AI & Programming
+                <ul class="submenu">
+                    <li><a href="/">AI Basics</a></li>
+                    <li><a href="/">Python</a></li>
+                    <li><a href="/">Java</a></li>
+                    <li><a href="/">SQL</a></li>
+                </ul>
+            </li>
+        </ul>
+    </nav>
+</header>
+
+<main>
+    <section class="academy-info">
+        <img src="logo.jpeg" alt="Logo" class="logo">
+        <h2>BALAJI COMPUTER AND CAREER ACADEMY</h2>
+        <p><strong>ISO Certified :</strong> 9001 : 2015 & MSME Registration</p>
+        <p>Skill Development | Career-Oriented Training</p>
+    </section>
+
+    <section class="blink">
+        <button class="btn" onclick="openPopup()">Enquire Now</button>
+    </section>
+
+<div class="popup-overlay" id="popup">
+    <div class="popup-box">
+        <h2>Enquiry Form</h2>
+
+<input type="text" placeholder="Full Name" id="name">
+<span class="error" id="nameError"></span>
+
+<input type="number" placeholder="Phone Number" id="phone">
+<span class="error" id="phoneError"></span>
+
+<input type="email" placeholder="Email ID" id="email">
+<span class="error" id="emailError"></span>
+
+<select id="qualification">
+    <option value="">Select Qualification</option>
+    <option>Below 10</option>
+    <option>10</option>
+    <option>10+2</option>
+    <option>UG</option>
+    <option>PG</option>
+    <option>Diploma</option>
+</select>
+<span class="error" id="qualificationError"></span>
+
+
+        <div class="popup-buttons">
+            <button onclick="submitForm()">Submit</button>
+            <button class="close-btn" onclick="closePopup()">Cancel</button>
+        </div>
+    </div>
+</div>
+
+
+    <section class="why-choose">
+        <h2>Why Choose Us</h2>
+        <ul>
+            <li>✔ Practical and Real-Time Training</li>
+            <li>✔ Job Oriented Courses</li>
+            <li>✔ Hands-on Projects</li>
+            <li>✔ Affordable Fees</li>
+        </ul>
+    </section>
+</main>
+
+<footer>
+    <div class="footer-content">
+        <div>
+            <h3>Contact Us</h3>
+            <p>📍 Address: 1D, Shaw Apartment, Tarachand Galli, R.K. Dev Path, Titagarh, Kolkata - 700119</p>
+            <p >📧 Email: balajicomputerandcareeracademy@gmail.com</p>
+            <p>📞 Phone: 9038831541 / 8013642871</p>
+        </div>
+
+        <div>
+            <h3>Our Trainers</h3>
+            <p>Soft Skills – <strong>S Sarkar</strong></p>
+            <p>Accounts & SAP – <strong>MC Mohan</strong></p>
+            <p>MS Office + Tally + Excel – <strong>B Rajesh</strong></p>
+            <p>Digital Marketing  – <strong>V Ravi</strong></p>
+            <p>Graphic Design – <strong>S Krishna Rao</strong></p>
+             <p>AI & Programming – <strong>U Harsha Vardhan</strong></p>
+        </div>
+    </div>
+
+    <p class="copyright">
+        © 2026 Balaji Computer and Career Academy
+    </p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
